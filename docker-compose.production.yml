@@ -149,7 +149,7 @@ services:
             start_period: 10s
 
     redis:
-        image: docker.io/redis:8.10
+        image: docker.io/redis:8.12
         restart: unless-stopped
         # RDB snapshot every 60 s when at least one key changed: the RQ queue (#460)
         # lives here (database /1), so it must survive a container restart.
