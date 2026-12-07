@@ -162,7 +162,7 @@ force-single-line = true
 
 [dependency-groups]
 dev = [
-    "coverage==7.17.5",
+    "coverage==7.18.0",
     "django-coverage-plugin==3.2.2",
     "django-debug-toolbar==8.0.0",
     "django-extensions==4.1",
@@ -235,6 +235,6 @@ dependencies = [
     "django-modeltranslation>=0.20.3",
     "uvicorn[standard]>=0.52.3",
     "django-rq==4.2.0",
-    "rq==3.0.0",
+    "rq==3.0.1",
     "django-webpack-loader==3.2.4",
 ]
