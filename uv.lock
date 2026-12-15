@@ -408,16 +408,16 @@ wheels = [
 
 [[package]]
 name = "django-rq"
-version = "4.2.0"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
     { name = "redis" },
     { name = "rq" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4e/de/333a4a89e6b74aa6c18eb189c3dd1fde17dbe7e8e1e9915033758a2dca72/django_rq-4.2.0.tar.gz", hash = "sha256:b1d6546f9f5446987dcc1146b5f9bd7c4343ad38551f984aefa8e331309b5364", size = 53480, upload-time = "2026-08-30T05:28:35.879Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/e3/0b7c3f1f9aaad170c958d024befdd870699470345ad26754a0f071abdc88/django_rq-4.3.0.tar.gz", hash = "sha256:4b7a459d47ec86cfdfc911b9e11627edfbcb6c4c51944e749c1ca99cc3c81c06", size = 62860, upload-time = "2026-12-12T09:58:51.512Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4e/77/09fcae297ff056132d10b5e258b386bf83744e63d3f4c3559cf6bad54368/django_rq-4.2.0-py3-none-any.whl", hash = "sha256:1a41151c2830184939b043e541eca0667b635f3deddcd3452ce52348cf5bbc38", size = 79592, upload-time = "2026-08-30T05:28:34.602Z" },
+    { url = "https://files.pythonhosted.org/packages/26/af/39f60c95630d0794bd894134c15bbf436e0bf27d4b7439176293ccf39409/django_rq-4.3.0-py3-none-any.whl", hash = "sha256:6ff9599ec8b6006e1f29c81675750e00c516e7bcc35635c57142aa030c1ee0bb", size = 91787, upload-time = "2026-12-12T09:58:50.015Z" },
 ]
 
 [[package]]
@@ -969,7 +969,7 @@ wheels = [
 
 [[package]]
 name = "openai"
-version = "3.66.0"
+version = "3.68.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -979,9 +979,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2a/bc/3c0d9bae5d46d714a40b39477eb205e2fac3fef76945865d01994b4e4c63/openai-3.66.0.tar.gz", hash = "sha256:2764e304af68a61827c3f27f9e6aaf613fbdcad7c37a34b098f5a51e5fe4c934", size = 2444727, upload-time = "2026-12-07T20:10:32.089Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/77/d50158769fc3c645b55c50c9eb9d35e958b3fe13f1869ccf5144dcc5ad86/openai-3.68.0.tar.gz", hash = "sha256:a04a68c6806814da43fef48d889533437f7407b0ac676444447604b6032e006a", size = 2553289, upload-time = "2026-12-12T04:28:09.691Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/48/5b/4e59853072e27be02f6b5f8f4b0a5e0cec5ef3505b385358f77e2137d243/openai-3.66.0-py3-none-any.whl", hash = "sha256:8c7436cd737cc08dc33f6154f284065ebed17643ece9558982efa908fb76e794", size = 2511728, upload-time = "2026-12-07T20:10:29.642Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/c1/a6544b3d4cb0cf0f129ab3a0d66e81be1f1d885225542c90c69eb7008f75/openai-3.68.0-py3-none-any.whl", hash = "sha256:02f47b83d2cb76bc9b6717a41910d142ab5e99c5e1eeed66b1577bcb09f400aa", size = 2683719, upload-time = "2026-12-12T04:28:07.695Z" },
 ]
 
 [[package]]
@@ -1389,16 +1389,16 @@ wheels = [
 
 [[package]]
 name = "rq"
-version = "3.0.1"
+version = "3.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "croniter" },
     { name = "redis" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/04/75/92a599884871f749e4c998a5c64bec5c11993604e41dc41cba77cfd44dc8/rq-3.0.1.tar.gz", hash = "sha256:2a030c133ccbe71908d04f1df10e97ac2a3d482d5e0f382a0c12deb30e5ba3ec", size = 805804, upload-time = "2026-11-28T14:24:29.242Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/be/b2525069164b8d18160ec90e28681530de8bf27b3e09a77dcbf746486f80/rq-3.1.0.tar.gz", hash = "sha256:34c72fd08421a4271bc64257041ec1de3a82f0522e3b9434a1aa370e3910b71c", size = 806715, upload-time = "2026-12-10T04:25:18.555Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/98/eb/8357658a39099404c1f2e0b890f26883f889065dec0ae88447b2f61f78e0/rq-3.0.1-py3-none-any.whl", hash = "sha256:e56109f4354ab4ae035d20fe1c2c5769c60bf39873f426de509e82c01f64ef44", size = 144193, upload-time = "2026-11-28T14:24:27.047Z" },
+    { url = "https://files.pythonhosted.org/packages/ee/b6/6c57a946100c58bfb66cae45de0b3591ba1f453706f09fbca7decdf0ce53/rq-3.1.0-py3-none-any.whl", hash = "sha256:ba5c2411ea868d9c080207a89d6cd85f4d7a1e1daaf5e2941777a48c8df92a8c", size = 144454, upload-time = "2026-12-10T04:25:06.474Z" },
 ]
 
 [[package]]
@@ -1523,7 +1523,7 @@ requires-dist = [
     { name = "django-modeltranslation", specifier = ">=0.20.3" },
     { name = "django-ninja", specifier = "==1.8.0" },
     { name = "django-redis", specifier = "==7.0.0" },
-    { name = "django-rq", specifier = "==4.2.0" },
+    { name = "django-rq", specifier = "==4.3.0" },
     { name = "django-webpack-loader", specifier = "==3.2.4" },
     { name = "gunicorn", specifier = "==27.0.1" },
     { name = "hiredis", specifier = "==3.5.0" },
@@ -1533,7 +1533,7 @@ requires-dist = [
     { name = "psycopg", extras = ["c"], specifier = "==3.3.10" },
     { name = "python-slugify", specifier = "==9.2.1" },
     { name = "redis", specifier = "==8.2.0" },
-    { name = "rq", specifier = "==3.0.1" },
+    { name = "rq", specifier = "==3.1.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.52.3" },
 ]
 
